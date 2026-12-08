@@ -26,3 +26,4 @@
 | 2026-11-19 | מה זה דרמו-קוסמטיקה ובמה היא שונה | https://www.judithgold.co.il/blogs/news/מה-זה-דרמו-קוסמטיקה-ובמה-היא-שונה | דרמו קוסמטיקה |
 | 2026-11-19 | ד״ר קליין: מדריך לכל הסדרות | https://www.judithgold.co.il/blogs/news/ד-ר-קליין-מדריך-לכל-הסדרות | ד״ר קליין |
 | 2026-12-01 | סדרת Hyaluronic Wine: למי היא מתאימה | https://www.judithgold.co.il/blogs/news/סדרת-hyaluronic-wine-למי-היא-מתאימה | היאלרוניק ווין |
+| 2026-12-08 | Super Food לעור: מה כדאי לדעת לפני שקונים | https://www.judithgold.co.il/blogs/news/super-food-לעור-מה-כדאי-לדעת-לפני-שקונים | סופר פוד לעור |
