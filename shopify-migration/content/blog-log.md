@@ -27,3 +27,4 @@
 | 2026-11-19 | ד״ר קליין: מדריך לכל הסדרות | https://www.judithgold.co.il/blogs/news/ד-ר-קליין-מדריך-לכל-הסדרות | ד״ר קליין |
 | 2026-12-01 | סדרת Hyaluronic Wine: למי היא מתאימה | https://www.judithgold.co.il/blogs/news/סדרת-hyaluronic-wine-למי-היא-מתאימה | היאלרוניק ווין |
 | 2026-12-08 | Super Food לעור: מה כדאי לדעת לפני שקונים | https://www.judithgold.co.il/blogs/news/super-food-לעור-מה-כדאי-לדעת-לפני-שקונים | סופר פוד לעור |
+| 2026-12-10 | סדרת DEEP עם בקוצ'יול: איך משלבים בשגרה | https://www.judithgold.co.il/blogs/news/סדרת-deep-עם-בקוצ-יול-איך-משלבים-בשגרה | DEEP בקוצ'יול |
