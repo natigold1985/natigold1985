@@ -28,3 +28,4 @@
 | 2026-12-01 | סדרת Hyaluronic Wine: למי היא מתאימה | https://www.judithgold.co.il/blogs/news/סדרת-hyaluronic-wine-למי-היא-מתאימה | היאלרוניק ווין |
 | 2026-12-08 | Super Food לעור: מה כדאי לדעת לפני שקונים | https://www.judithgold.co.il/blogs/news/super-food-לעור-מה-כדאי-לדעת-לפני-שקונים | סופר פוד לעור |
 | 2026-12-10 | סדרת DEEP עם בקוצ'יול: איך משלבים בשגרה | https://www.judithgold.co.il/blogs/news/סדרת-deep-עם-בקוצ-יול-איך-משלבים-בשגרה | DEEP בקוצ'יול |
+| 2026-12-13 | איך יודעים מה סוג העור שלי? מבחן פשוט | https://www.judithgold.co.il/blogs/news/%D7%90%D7%99%D7%9A-%D7%99%D7%95%D7%93%D7%A2%D7%99%D7%9D-%D7%9E%D7%94-%D7%A1%D7%95%D7%92-%D7%94%D7%A2%D7%95%D7%A8-%D7%A9%D7%9C%D7%99-%D7%9E%D7%91%D7%97%D7%9F-%D7%A4%D7%A9%D7%95%D7%98 | סוג עור |
