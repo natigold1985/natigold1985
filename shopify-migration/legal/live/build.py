@@ -18,7 +18,7 @@ def html(md):
     out = []
     for b in re.split(r"\n\s*\n", md.strip()):
         L = b.split("\n")
-        if b.startswith("## "): out.append(f"<h2>{inline(b[3:])}</h2>")
+        if b.startswith("## "): out.append(("<h2 id=\"cookies\">" if "Cookies" in b else "<h2>") + inline(b[3:]) + "</h2>")
         elif L[0].startswith("- "): out.append("<ul>" + "".join(f"<li>{inline(x[2:])}</li>" for x in L) + "</ul>")
         elif re.match(r"\d+\. ", L[0]): out.append("<ol>" + "".join("<li>" + inline(re.sub(r"^\d+\. ", "", x)) + "</li>" for x in L) + "</ol>")
         else: out.append(f"<p>{inline(b)}</p>")
