@@ -55,7 +55,7 @@
 <a class="jg-wa-fab" href="https://wa.me/{{ jg_wa }}?text={{ 'היי יהודית, אשמח לייעוץ' | url_encode }}" target="_blank" rel="noopener" aria-label="שליחת הודעה ליהודית בוואטסאפ">{{ jg_wa_icon }}</a>
 <script>document.body.classList.add('template-{{ request.page_type }}');</script>
 
-{%- if request.page_type == 'index' or page.handle == 'contact' or page.handle == 'צור-קשר' or page.handle == 'אודות' -%}
+{%- if request.page_type == 'index' or page.handle == 'contact' or page.handle == 'צור-קשר' or page.handle == 'אודות' or page.handle contains 'בחיפה' or page.handle == 'טיפולים-בקליניקה' -%}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -69,6 +69,7 @@
   "telephone": "+972-54-744-4478",
   "email": "judithgold10@gmail.com",
   "priceRange": "₪₪",
+  "openingHours": ["Su 09:00-19:00", "Mo 09:00-19:00", "Tu 09:00-19:00", "We 09:00-19:00", "Th 09:00-19:00", "Fr 09:00-16:00"],
   "currenciesAccepted": "ILS",
   "address": {
     "@type": "PostalAddress",
@@ -77,10 +78,12 @@
     "addressRegion": "מחוז חיפה",
     "addressCountry": "IL"
   },
+  "geo": {"@type": "GeoCoordinates", "latitude": 32.7949865, "longitude": 34.9963889},
+  "hasMap": "https://www.google.com/maps?cid=12008742960682791420",
   "areaServed": [{"@type": "City", "name": "חיפה"}, {"@type": "Country", "name": "ישראל"}],
   "knowsAbout": ["טיפולי פנים", "ניקוי עור עמוק", "פילינג", "אנטי-אייג'ינג", "הבהרת פיגמנטציה", "טיפולי אקנה", "ד״ר קליין", "Dr. Klein", "דרמו-קוסמטיקה"],
   "brand": {"@type": "Brand", "name": "Dr. Klein – ד״ר קליין"},
-  "sameAs": ["https://www.instagram.com/judithgold04", "https://wa.me/{{ jg_wa }}"],
+  "sameAs": ["https://www.instagram.com/judithgold04", "https://www.instagram.com/judithgoldclinic/", "https://www.facebook.com/judithgoldaesthetic/", "https://www.google.com/maps?cid=12008742960682791420", "https://wa.me/{{ jg_wa }}"],
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
     "name": "טיפולים במכון",
