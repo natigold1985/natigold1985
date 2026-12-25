@@ -1,6 +1,12 @@
 # Judith Gold blog: writing and publishing guidelines
 
-A scheduled task reads this file before every post. Runs on Sunday, Tuesday and Thursday; at most 12 new items per calendar month, counting articles and new content pages together. Before writing, count this month's entries in blog-log.md and stop if there are already 12.
+A scheduled task reads this file before every post. Runs on Sunday, Tuesday and Thursday; at most 13 new items per calendar month, counting articles and new content pages together. Before writing, count this month's entries in blog-log.md and stop if there are already 13.
+
+Order of priority each month:
+1. Five articles optimised in Contadu (target score 90 or higher). These come first and are never dropped to make room for others.
+2. Other articles fill the remaining places, up to 13 in total.
+
+Never state a Contadu score that was not read from Contadu itself.
 
 ## Store and access
 - Shopify store: judithgold.myshopify.com. Use the Composio Shopify connector, account `judithgold-v2`, tool `SHOPIFY_GRAPH_QL_QUERY`.
